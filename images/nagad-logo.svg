@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" role="img" aria-label="Nagad logo">
+  <rect width="320" height="120" rx="24" fill="#F5A623"/>
+  <circle cx="92" cy="60" r="34" fill="#ffffff"/>
+  <path d="M76 48h32c11 0 20 9 20 20s-9 20-20 20H76V48z" fill="#F5A623"/>
+  <path d="M102 48h16v40h-16z" fill="#ffffff"/>
+  <text x="148" y="72" fill="#ffffff" font-family="Arial, sans-serif" font-size="34" font-weight="700">Nagad</text>
+</svg>

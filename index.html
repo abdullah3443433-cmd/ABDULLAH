@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="MR.UZUMAKI ABDULLAH official gaming website with games, tournaments, gallery, and contact links.">
+<meta name="keywords" content="MR.UZUMAKI ABDULLAH, gaming, Free Fire, Blood Strike, Naruto, tournament, gallery">
+<meta name="author" content="MR.UZUMAKI ABDULLAH">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#050816">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self'; frame-src https://www.youtube.com; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me https://www.facebook.com;">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+<meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=()">
+
+<title>MR.UZUMAKI ABDULLAH</title>
+
+<link rel="canonical" href="https://yourdomain.com/">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="images/profile.png.jfif">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div id="loading-screen">
+<div class="loader"></div>
+<p>Loading Experience...</p>
+</div>
+
+<div class="custom-cursor"></div>
+<div id="particles"></div>
+
+<div class="owner-modal" id="owner-modal" aria-hidden="true">
+<div class="owner-modal-card">
+<h3>Owner Access</h3>
+<p>Unlock profile editing and control for the site.</p>
+<input type="password" id="owner-password" placeholder="Enter password">
+<div class="owner-modal-actions">
+<button type="button" id="owner-submit">Unlock</button>
+<button type="button" id="owner-cancel">Cancel</button>
+</div>
+<p class="owner-message" id="owner-message"></p>
+<div class="owner-controls" id="owner-controls">
+<hr style="border:none;border-top:1px solid rgba(255,255,255,.1);margin:12px 0;">
+<input id="owner-name-input" type="text" placeholder="Change owner name">
+<input id="owner-bio-input" type="text" placeholder="Change bio">
+<input id="owner-logo-input" type="file" accept="image/*">
+<input id="chatgpt-api-key" type="password" placeholder="ChatGPT API Key (optional)">
+<small style="color:var(--muted);font-size:11px;margin-top:4px;">Get key from <a href="https://platform.openai.com/api-keys" target="_blank" style="color:var(--accent);">OpenAI</a></small>
+<button type="button" id="owner-save">Save Profile</button>
+</div>
+</div>
+</div>
+
+<aside class="left-sidebar reveal">
+<div class="sidebar-links">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#gallery">Gallery</a>
+<a href="#ai">AI Chat</a>
+<a href="#contact">Contact</a>
+</div>
+<div class="sidebar-ai">
+<h4>AI Assistant</h4>
+<div class="ai-chat" id="ai-chat-sidebar"></div>
+<input id="ai-input-sidebar" type="text" placeholder="Ask me anything...">
+<button id="ai-send-sidebar" type="button">Send</button>
+</div>
+</aside>
+
+<button class="sidebar-toggle" id="sidebar-toggle" type="button" aria-label="Toggle sidebar">❯</button>
+
+<header>
+
+<div class="logo" id="site-title">
+
+MR.UZUMAKI ABDULLAH
+
+</div>
+
+<!-- Hidden profile elements for JS -->
+<div style="display:none;">
+<img id="profile-logo" src="images/profile.png.jfif" alt="Owner profile">
+<h3 id="site-owner-name">MR.UZUMAKI ABDULLAH</h3>
+<p id="owner-bio">Gaming • Streaming • Tournament Host</p>
+</div>
+
+<div class="header-actions">
+<button class="download-btn" id="download-btn" type="button">⬇ Download</button>
+<button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle theme">🌙</button>
+<button class="icon-btn" id="audio-toggle" type="button" aria-label="Toggle music">🎵</button>
+<button class="icon-btn" id="background-toggle" type="button" aria-label="Toggle background effects">✨</button>
+<button class="icon-btn" id="owner-access-btn" type="button" aria-label="Owner access">🔐</button>
+<nav>
+
+<a href="#home">Home</a>
+
+<a href="#about">About</a>
+
+<a href="#games">Games</a>
+
+<a href="#tournament">Tournament</a>
+
+<a href="#gallery">Gallery</a>
+
+<a href="#youtube">YouTube</a>
+
+<a href="#contact">Contact</a>
+
+</nav>
+</div>
+
+</header>
+
+<section class="games" id="games">
+
+<h2>POPULAR GAMES</h2>
+
+<div class="game-box">
+
+<div class="card game-card" data-game="com.dts.freefiremax">
+<img src="images/freefire.jpg.webp" alt="Free Fire">
+<h3>FREE FIRE MAX</h3>
+<p>Battle Royale</p>
+<small style="color:var(--muted);font-size:11px;margin-top:8px;display:block;">Tap to Install</small>
+</div>
+
+<div class="card game-card" data-game="com.multiusesplayer.apps.bloodstrike">
+<img src="images/bloodstrike.jpg.jfif" alt="Blood Strike">
+<h3>BLOOD STRIKE</h3>
+<p>FPS Shooter</p>
+<small style="color:var(--muted);font-size:11px;margin-top:8px;display:block;">Tap to Install</small>
+</div>
+
+<div class="card game-card" data-game="com.netease.ko2">
+<img src="images/knivesout.jpg.jpg" alt="Knives Out">
+<h3>KNIVES OUT</h3>
+<p>Battle Royale</p>
+<small style="color:var(--muted);font-size:11px;margin-top:8px;display:block;">Tap to Install</small>
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT SECTION -->
+
+<section class="about" id="about">
+
+<h2>ABOUT MR.UZUMAKI ABDULLAH</h2>
+
+<div class="about-box">
+
+<img src="images/profile.png.jfif" alt="Profile">
+
+<div class="about-text">
+
+<h3>Professional Gamer & Tournament Host</h3>
+
+<p>
+
+Welcome to my official gaming website.
+
+I play Free Fire MAX, Blood Strike,
+
+Knives Out and many more games.
+
+Join our Custom Rooms, Esports Tournament,
+
+watch amazing gameplay videos and become
+
+part of our Gaming Community.
+
+</p>
+
+<a href="#">Join Community</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="hero" id="home">
+
+<h1>
+
+WELCOME GAMERS
+
+</h1>
+
+<p>
+
+Free Fire
+
+Blood Strike
+
+Naruto
+
+Gaming Community
+
+</p>
+
+<div class="buttons">
+
+<a href="#">
+
+Explore
+
+</a>
+
+<a href="#">
+
+Join Now
+
+</a>
+
+</div>
+
+</section>
+
+<section class="tournament" id="tournament">
+
+<h2>UPCOMING TOURNAMENTS</h2>
+
+<div class="tournament-grid">
+
+<div class="tour-card">
+<h3>FREE FIRE MAX</h3>
+<p>Custom Room</p>
+<h4>Prize Pool: 500৳</h4>
+<button>Register</button>
+</div>
+
+<div class="tour-card">
+<h3>BLOOD STRIKE</h3>
+<p>Battle Royale</p>
+<h4>Prize Pool: 1000৳</h4>
+<button>Register</button>
+</div>
+
+<div class="tour-card">
+<h3>KNIVES OUT</h3>
+<p>Squad Match</p>
+<h4>Prize Pool: 700৳</h4>
+<button>Register</button>
+</div>
+
+</div>
+
+</section>
+
+<section class="youtube" id="youtube">
+
+<h2>WATCH MY LATEST VIDEOS</h2>
+
+<div class="youtube-box">
+
+<a href="https://www.youtube.com/watch?v=TCHiFA4397Q" target="_blank" rel="noopener noreferrer" class="youtube-card">
+    <img src="https://img.youtube.com/vi/TCHiFA4397Q/maxresdefault.jpg" alt="Latest YouTube video preview">
+    <div class="youtube-overlay">
+        <span>▶</span>
+        <p>Watch New Video</p>
+    </div>
+</a>
+
+</div>
+
+</section>
+
+<section class="gallery" id="gallery">
+
+<h2>GAME GALLERY</h2>
+
+<div class="gallery-grid">
+
+<div class="gallery-item">
+<img src="images/gallery1.jpg.jpg" alt="Gallery 1">
+</div>
+
+<div class="gallery-item">
+<img src="images/gallery2.jpg.jpg" alt="Gallery 2">
+</div>
+
+<div class="gallery-item">
+<img src="images/gallery3.jpg.jfif" alt="Gallery 3">
+</div>
+
+<div class="gallery-item">
+<img src="images/gallery4.jpg.jfif" alt="Gallery 4">
+</div>
+
+<div class="gallery-item">
+<img src="images/gallery5.jpg.jfif" alt="Gallery 5">
+</div>
+
+<div class="gallery-item">
+<img src="images/gallery6.jpg.jpg" alt="Gallery 6">
+</div>
+
+</div>
+
+</section>
+
+<section class="register-section">
+<div class="register-card reveal">
+<div class="register-copy">
+<h2>TOURNAMENT REGISTRATION</h2>
+<p>Register now for the next elite tournament and secure your place in the arena.</p>
+<ul class="register-benefits">
+<li>Live match access</li>
+<li>Professional hosting</li>
+<li>Prize pool rewards</li>
+</ul>
+</div>
+<form class="register-form">
+<input type="text" placeholder="Player Name" required>
+<input type="text" placeholder="Game UID" required>
+<input type="tel" placeholder="Phone Number" required>
+<select required>
+<option value="" disabled selected>Select Game</option>
+<option>Free Fire Max</option>
+<option>Blood Strike</option>
+<option>Knives Out</option>
+</select>
+<div class="payment-options">
+<a href="https://www.bkash.com/" target="_blank" rel="noopener noreferrer" class="payment-card">
+<img src="images/bkash-logo.svg" alt="bKash">
+</a>
+<a href="https://www.nagad.com.bd/" target="_blank" rel="noopener noreferrer" class="payment-card">
+<img src="images/nagad-logo.svg" alt="Nagad">
+</a>
+</div>
+<button type="submit">Register Now</button>
+<p class="form-message" id="form-message"></p>
+</form>
+</div>
+</section>
+
+<section class="winner-board">
+<h2>WINNER BOARD</h2>
+<div class="winner-grid">
+<div class="winner-card reveal">
+<h3>Free Fire Max</h3>
+<p>1st Place - ShadowX</p>
+<span>500৳</span>
+</div>
+<div class="winner-card reveal">
+<h3>Blood Strike</h3>
+<p>1st Place - NeonKing</p>
+<span>1000৳</span>
+</div>
+<div class="winner-card reveal">
+<h3>Knives Out</h3>
+<p>1st Place - BladePro</p>
+<span>700৳</span>
+</div>
+</div>
+</section>
+
+<section class="ai-section reveal" id="ai">
+<h2>AI COMMUNITY CHAT</h2>
+<p>Talk with the site AI assistant for updates, game tips, and support.</p>
+<div class="ai-chat-box">
+<div class="ai-chat" id="ai-chat-main"></div>
+<div class="ai-input-row">
+<input id="ai-input-main" type="text" placeholder="Write something...">
+<button id="ai-send-main" type="button">Send</button>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<h2>CONTACT</h2>
+<div class="contact-box">
+<div class="contact-info">
+<h3>Get In Touch</h3>
+<p>Email: abdullah3443433@gmail.com</p>
+<p>Phone: +880 01789229712</p>
+<p>Location: Bangladesh</p>
+<div class="social-links">
+<a class="whatsapp-btn" href="https://wa.me/8801789229712" target="_blank" rel="noopener noreferrer">📱 WhatsApp Now</a>
+<a class="facebook-btn" href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">📘 Facebook</a>
+</div>
+</div>
+<div class="contact-form">
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<textarea placeholder="Your Message"></textarea>
+<button type="submit">Send Message</button>
+</div>
+</div>
+</section>
+
+<footer class="site-footer">
+<div>
+<h3><MR class="ABDULLAH"></MR>
+<RAKIN></RAKIN>
+<IMRAN></IMRAN></h3>
+<p>Gaming • Tournament • Community</p>
+</div>
+<div>
+<p>Visitors: <span id="visitor-count">0</span></p>
+</div>
+<div>
+<p>© 2026 | All Rights Reserved</p>
+</div>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" role="img" aria-label="bKash logo">
+  <rect width="320" height="120" rx="24" fill="#E2136E"/>
+  <circle cx="96" cy="60" r="34" fill="#ffffff"/>
+  <path d="M82 48h28c11 0 20 9 20 20s-9 20-20 20H82V48z" fill="#E2136E"/>
+  <path d="M110 48h16v40h-16z" fill="#ffffff"/>
+  <text x="150" y="72" fill="#ffffff" font-family="Arial, sans-serif" font-size="34" font-weight="700">bKash</text>
+</svg>
